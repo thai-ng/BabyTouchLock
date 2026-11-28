@@ -1,0 +1,26 @@
+# .NET build outputs
+bin/
+obj/
+publish/
+*.user
+*.suo
+.vs/
+
+# Release / packaging artifacts (built by CI, not committed)
+*.msix
+*.msixbundle
+*.appinstaller
+*.msi
+*.zip
+*.pfx
+*.cer
+installer/out/
+installer/stage-*/
+
+# Logs and local install staging
+*.log
+touchlock.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
